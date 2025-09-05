@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ms">
+<head>
+  <meta charset="utf-8">
+  <title>Pengurusan Emosi & Stress</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Reveal.js CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js/dist/reveal.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js/dist/theme/black.css" id="theme">
+</head>
+<body>
+  <div class="reveal">
+    <div class="slides">
+      
+      <!-- Slide 1 -->
+      <section>
+        <h2>Pengurusan Emosi & Stress</h2>
+        <p>Kelas Khas Untuk Wanita</p>
+        <p><small>NR Therapy Centre</small></p>
+      </section>
+
+      <!-- Slide 2 -->
+      <section>
+        <h3>Objektif Kelas</h3>
+        <ul>
+          <li>Kenal pasti konflik emosi tersembunyi</li>
+          <li>Fahami cara aktifkan mode tenang tubuh</li>
+          <li>Belajar reset & urus emosi secara natural</li>
+        </ul>
+      </section>
+
+      <!-- Slide 3 -->
+      <section>
+        <h3>Bahagian 1 (60 minit)</h3>
+        <p><b>Pengenalan & Kesedaran Emosi</b></p>
+        <ul>
+          <li>Memahami apa itu emosi & stress</li>
+          <li>Jenis konflik emosi wanita</li>
+          <li>Simptom emosi tidak stabil</li>
+        </ul>
+      </section>
+
+      <!-- Slide 4 -->
+      <section>
+        <h3>Bahagian 2 (60 minit)</h3>
+        <p><b>Tubuh & Mode Tenang</b></p>
+        <ul>
+          <li>Fahami gelombang otak</li>
+          <li>Teknik aktifkan mode tenang tubuh</li>
+          <li>Amalan mudah harian</li>
+        </ul>
+      </section>
+
+      <!-- Slide 5 -->
+      <section>
+        <h3>Bahagian 3 (40 minit)</h3>
+        <p><b>Bicara Hati & Teaser Terapi</b></p>
+        <ul>
+          <li>Sesi perkongsian perasaan</li>
+          <li>10 minit teaser terapi NR</li>
+          <li>Healing circle bersama peserta</li>
+        </ul>
+      </section>
+
+      <!-- Slide 6 -->
+      <section>
+        <h2>Terima Kasih</h2>
+        <p>Hubungi kami: +6017-6534105</p>
+      </section>
+
+    </div>
+  </div>
+
+  <!-- Reveal.js JS -->
+  <script src="https://cdn.jsdelivr.net/npm/reveal.js/dist/reveal.js"></script>
+  <script>
+    Reveal.initialize();
+  </script>
+</body>
+</html>
